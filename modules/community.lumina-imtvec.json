@@ -35,6 +35,37 @@
         "maxExclusive": "2.0.0",
         "min": "1.1.0"
       }
+    },
+    {
+      "assetBytes": 467854,
+      "assetName": "community.lumina-imtvec-2.0.0.lumina-workshop",
+      "luminaVersion": {
+        "min": "2.0.0"
+      },
+      "manifestSha256": "d344afbd4e2e02015cf6d3788f5df633ea5e141057158c7b26171659870f0344",
+      "permissions": [
+        {
+          "name": "image.pick",
+          "reason": "由用户选择要转换的插画，读取像素后交给本地 ONNX 后端矢量化"
+        },
+        {
+          "name": "color-library.read",
+          "reason": "交接时读取当前宿主色库 ID，供 Lumina 转换器核对颜色"
+        },
+        {
+          "name": "handoff.image",
+          "reason": "把生成的双层平面矢量 SVG 与兼容 PNG 预览交给 Lumina 转换器"
+        }
+      ],
+      "releaseTag": "v2.0.0",
+      "revocation": null,
+      "sha256": "531ccaa5a57986fe13449efa4a1b466ed7a8e2cdc469c19c8478d19e09ff6fb7",
+      "state": "active",
+      "version": "2.0.0",
+      "workshopApi": {
+        "maxExclusive": "2.0.0",
+        "min": "1.1.0"
+      }
     }
   ]
 }
