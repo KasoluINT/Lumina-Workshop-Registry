@@ -37,12 +37,12 @@
       }
     },
     {
-      "assetBytes": 484195,
-      "assetName": "community.lumina-imtvec-2.1.4.lumina-workshop",
+      "assetBytes": 484334,
+      "assetName": "community.lumina-imtvec-2.1.5.lumina-workshop",
       "luminaVersion": {
         "min": "2.0.0"
       },
-      "manifestSha256": "22a9315811417b039f31459466dc1cda9c603e3eeb2a23477ed924396f9a0e51",
+      "manifestSha256": "de04cd2b590eaa1b6470396e01983cb05b30e6ac8e345353138915cff20630a5",
       "permissions": [
         {
           "name": "image.pick",
@@ -57,11 +57,11 @@
           "reason": "把生成的双层平面矢量 SVG 与兼容 PNG 预览交给 Lumina 转换器"
         }
       ],
-      "releaseTag": "v2.1.4",
+      "releaseTag": "v2.1.5",
       "revocation": null,
-      "sha256": "7b1af9fde2995130799a55a246033ec277133b1db9f26e462af0cc743c63c5ab",
+      "sha256": "7d1cce16f41cf99d1e03c07c521b4f93a8f5246c0158fff9ba8f0feeb947199a",
       "state": "active",
-      "version": "2.1.4",
+      "version": "2.1.5",
       "workshopApi": {
         "maxExclusive": "2.0.0",
         "min": "1.1.0"
