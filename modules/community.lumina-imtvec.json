@@ -37,12 +37,12 @@
       }
     },
     {
-      "assetBytes": 299034,
-      "assetName": "community.lumina-imtvec-3.0.1.lumina-workshop",
+      "assetBytes": 299644,
+      "assetName": "community.lumina-imtvec-3.0.2.lumina-workshop",
       "luminaVersion": {
         "min": "2.0.0"
       },
-      "manifestSha256": "01cd637fbbce9284429e0dc103fa2cd60fe5b5104faac1ed812ae2337042d672",
+      "manifestSha256": "b4a556bb0063eda1017ea5cbe11e12debe6e76f692efaf692ea09b9948584c54",
       "permissions": [
         {
           "name": "image.pick",
@@ -57,11 +57,11 @@
           "reason": "把生成的亚像素共享边界平面矢量 SVG 与兼容 PNG 预览交给 Lumina 转换器"
         }
       ],
-      "releaseTag": "v3.0.1",
+      "releaseTag": "v3.0.2",
       "revocation": null,
-      "sha256": "f8a6a6a9168e211bdbcaed72145b83737b69beb630db0c61f459f5789019e658",
+      "sha256": "2de9bb0245824bfb3df2c0bb92381cc187b1f4663c5c576507716ebf287269bd",
       "state": "active",
-      "version": "3.0.1",
+      "version": "3.0.2",
       "workshopApi": {
         "maxExclusive": "2.0.0",
         "min": "1.1.0"
