@@ -37,16 +37,16 @@
       }
     },
     {
-      "assetBytes": 485317,
-      "assetName": "community.lumina-imtvec-2.1.7.lumina-workshop",
+      "assetBytes": 299034,
+      "assetName": "community.lumina-imtvec-3.0.1.lumina-workshop",
       "luminaVersion": {
         "min": "2.0.0"
       },
-      "manifestSha256": "224bd5f5f5adce7a1d93c2ea6f1b204d4b7d0964b6e49e89aa18ea3cc2bd6b98",
+      "manifestSha256": "01cd637fbbce9284429e0dc103fa2cd60fe5b5104faac1ed812ae2337042d672",
       "permissions": [
         {
           "name": "image.pick",
-          "reason": "由用户选择要转换的插画，读取像素后交给本地 ONNX 后端矢量化"
+          "reason": "由用户选择要转换的插画，交由本地单模型 ONNX 后端矢量化（源码 Apache-2.0；自训模型 boundary_contour_v4.onnx 遵循 CC-BY-NC-SA-4.0，仅限非商用）"
         },
         {
           "name": "color-library.read",
@@ -54,14 +54,14 @@
         },
         {
           "name": "handoff.image",
-          "reason": "把生成的双层平面矢量 SVG 与兼容 PNG 预览交给 Lumina 转换器"
+          "reason": "把生成的亚像素共享边界平面矢量 SVG 与兼容 PNG 预览交给 Lumina 转换器"
         }
       ],
-      "releaseTag": "v2.1.7",
+      "releaseTag": "v3.0.1",
       "revocation": null,
-      "sha256": "60ada3fbee26d67b41abd123fcd7ce91c39bfe8c096664639347625ca86aa45b",
+      "sha256": "f8a6a6a9168e211bdbcaed72145b83737b69beb630db0c61f459f5789019e658",
       "state": "active",
-      "version": "2.1.7",
+      "version": "3.0.1",
       "workshopApi": {
         "maxExclusive": "2.0.0",
         "min": "1.1.0"
